@@ -44,7 +44,7 @@ title: "Personal"
 
 <p>
 On a personal note, I enjoy running, hiking and nature.  
-In 2025, I completed the New York City Marathon and I am currently training for the 2026 edition.
+In 2025 and 2026, I completed the New York City Marathon and I am currently training for my next half marathon.
 </p>
 
 <div class="personal-images">
