@@ -23,7 +23,7 @@ Dr. Margaux Delporte is an Assistant Professor in Biostatistics at the Departmen
 <div class="updates-grid">
     <div class="update-date">2026/12/09</div>
   <div class="update-text">
-    Article on false discovery rate control for microbiome data has been accepted in Statistics in Medicine [<a href="[https://web.uri.edu/chs/2026/09/25/biostatistician-joins-uris-department-of-public-health-faculty/](https://arxiv.org/abs/2611.08726)">article</a>].
+    Article on false discovery rate control for microbiome data has been accepted in Statistics in Medicine [<a href="https://arxiv.org/abs/2611.08726">article</a>].
   </div>
   <div class="update-date">2026/09/09</div>
   <div class="update-text">
